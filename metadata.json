@@ -1,0 +1,6 @@
+{
+  "name": "Indian Real Estate Legal AI",
+  "description": "An expert legal suite for Indian property title verification, land due diligence, risk vetting, and professional conveyancing drafts under Indian property laws.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
